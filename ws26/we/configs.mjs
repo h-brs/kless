@@ -109,7 +109,7 @@ export const config = {
         id: "09_svg",
         title: "Kapitel 9: Scalable Vector Graphics (SVG)",
         items: [
-          slidecast("09_svg", 87),
+          slidecast("09_svg", 86),
           pdf_viewer("09_svg", "exercise", "Übung", "💻"),
           //pdf_viewer("09_svg", "solution", "Musterlösung", "✅"),
         ],
