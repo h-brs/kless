@@ -102,7 +102,16 @@ export const config = {
         items: [
           slidecast("08_async", 86),
           pdf_viewer("08_async", "exercise", "Übung", "💻"),
-          //pdf_viewer("08_async", "solution", "Musterlösung", "✅"),
+          pdf_viewer("08_async", "solution", "Musterlösung", "✅"),
+        ],
+      },
+      {
+        id: "09_svg",
+        title: "Kapitel 9: Scalable Vector Graphics (SVG)",
+        items: [
+          slidecast("09_svg", 86),
+          pdf_viewer("09_svg", "exercise", "Übung", "💻"),
+          //pdf_viewer("09_svg", "solution", "Musterlösung", "✅"),
         ],
       },
     ],
